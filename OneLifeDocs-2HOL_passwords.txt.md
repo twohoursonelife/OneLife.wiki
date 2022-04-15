@@ -1,15 +1,20 @@
 From twohoursonelife/OneLifeDocs
 
-=====================================================================================
-2HOL PASSWORDS, TECHNICAL DESCRIPTION OF THE FEATURE, version 2a, June 12, 2020
+
+
+
 =====================================================================================
 
-I.WHAT IS IT
+2HOL PASSWORDS, TECHNICAL DESCRIPTION OF THE FEATURE, version 2a, June 12, 2020
+
+=====================================================================================
+
+## I.WHAT IS IT
 
 This document is a description of the gameplay feature implemented, the code addition to the core code of One Hour One Life (OHOL). The modification is made for mod Two Hours One Life (2HOL).
 Currently the addition can be viewed at https://github.com/twohoursonelife/OneLife/tree/password-protected-transitions .
 
-II.WHAT IT DOES
+## II.WHAT IT DOES
 
 In OHOL, in-game objects transmute into each other according to so-called "transitions", the sets of game rules about crafting: how to turn one thing into another thing.
 
@@ -17,7 +22,7 @@ The aim of the current update is to introduce SAID PHRASES - words, typed by pla
 
 On practice, currently the aimed application of the feature is the addition of "password doors", the doors that can be opened only by a magic word. Which magic word is determined by the door creator, i. e. the player.
 
-III.HOW IT WORKS/HOW CAN I USE THIS - DESCRIPTION FOR PLAYERS
+## III.HOW IT WORKS/HOW CAN I USE THIS - DESCRIPTION FOR PLAYERS
 
 Certain structures in the game are considered "magic": before constructing them the player has the option to say certain predetermined magic incantation, just like the way the naming works. For example, it can be "THE MAGIC WORD IS [some word]". After that, if, during the current life, the player will construct one of magic structures, only the player who possesses the knowledge of the word used before the construction will be allowed any interaction with the object.
     - The magic phrase can be said anywhere, anytime: it "sticks" to the character indefinitely (until the current life lasts), allowing the interaction with any magical structure attuned to the said word without limit;
@@ -33,7 +38,7 @@ Certain structures in the game are considered "magic": before constructing them 
     
     I know that there are so-called "magic doors" in the latest verison of the game, the codephrase to invoke their potential is "THE MAGIC WORD IS..." I gather the ingredients to make it. When it becomes clear that I'm going to succeed in the construction during the current life, I, while being in the desert, tell the secret to the cactus: "THE MAGIC WORD IS UUGHHWRBRGH". After the cactus and I share the secret, I can be sure the magic will work any time, wherever I'll make the magic door. I prepare the yet-to-be-installed magic door: as a pickable item it still doesn't possess magic, anybody can lift it, as well as construct it. I place stakes on the ground, the usual way to prepare the construction site. After that I use the prepared door on stakes: the structure is finished. Immediately I try to open the door: the attempt failed since my magic is erased by the act of construction, but the door remembers the word. There are other players around, and I don't want them to know my secret, so I wander to desert again, and say again: "THE MAGIC WORD IS UGHHWRBRGH". I return, try to interact with the door again, but it not lets me open it anyway, since I misspelled my password: there must be two Us at the beginning of the word. But I don't realize it: being incredibly pissed, I die and write an angry rant on 2HOL Discord.
 
-IV.HOW IT WORKS/HOW CAN I USE THIS - DESCRIPTION FOR MODDERS
+## IV.HOW IT WORKS/HOW CAN I USE THIS - DESCRIPTION FOR MODDERS
 
 In object files, the instruction to set up certain flag to certain kind of object looks like
 >        NAME# +INSTRUCTION
@@ -68,7 +73,7 @@ There are no in-built restrictions on numbers of password-bearing objects that p
 
 Regarding specifically password-protected doors (in addition to other possible feature applications): it is expected that this is going to be the best property-protecting option available at the moment; therefore, it must go at a luxurious price effort and resource-wise; the regular upkeep in a form of paid attention to reset decay timer is expected to be the main limiting factor against mass-producing of password-protected objects.
 
-V.SERVER SETTINGS
+## V.SERVER SETTINGS
 
 The feature is coded with a number of tunable options, added as .ini files to .\settings folder.
     
