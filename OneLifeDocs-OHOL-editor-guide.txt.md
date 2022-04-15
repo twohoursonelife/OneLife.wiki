@@ -1,3 +1,5 @@
+From twohoursonelife/OneLifeDocs
+
 ONE HOUR ONE LIFE EDITOR
 
 This is a descriptive guide about EditOneLife.exe, OHOL asset editor. The official documentation is scarce and available only on GitHub repository. The tool was created by Jason Rohrer solely for Jason Rohrer, at the beginning the interface does not look too friendly and the program, while obviously quite sufficient for needs of a single game designer, sometimes shows unstable behavior under various technical circumstances. The purpose of this document is to give a clue to an aspiring modder about how to use it. Some descriptions of parts of the usual workflow of game assets preparation are provided as well.
