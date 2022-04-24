@@ -11,7 +11,7 @@ You must first be granted permission via the server settings:
 Once you have permission, you can edit your client setting [vogModeOn.ini](https://github.com/twohoursonelife/OneLife/blob/master/gameSource/settings/vogModeOn.ini) to `1` to allow the use of VOG mode in your next life.
 When on the server, enable VOG mode with `Shift + V`. You will know it worked by moving with the arrow keys and your character no longer moves with you.
 
-## VOG Actions:
+## VOG Actions
 - Jump to next player Shift + M
 - Jump to previous player Shift + N
 - Open item spawn menu Shift + I
