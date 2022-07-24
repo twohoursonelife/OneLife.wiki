@@ -15,3 +15,4 @@ When on the server, enable VOG mode with `Shift + V`. You will know it worked by
 - Jump to next player Shift + M
 - Jump to previous player Shift + N
 - Open item spawn menu Shift + I
+- Teleport your character to the currently highlighted location Shift + T
