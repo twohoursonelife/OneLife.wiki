@@ -23,19 +23,29 @@ The transition file for that transition is named `-1_8866.txt` and contains:
 
 ### Incomplete transition nuances
 A + -1 = C + 0 Eating Transition if A has food value > 0
+
 A + -1 = C + 0 Generic Use Transition if A has food value = 0
+
 A + -1 = C + D Use on Bare Ground
+
 -2 + B = 0 + D Default Transition if A is a person
+
 A + 0 = C + D Generic on-person Transition if B is a person, used to inflict wounds, which is D
 
+
 -1 + B = 0 + D decay. If autoDecaySeconds < 0, then it means decay time in epochs, 1 epoch = 1 hour in server settings
+
 -1 + B = 0 + D move if move type is not None
 
 
 
+
 0 + B = 0 + D if B has &writable tag and D has &written tag, this is triggered when you hold B and speak
+
 0 + B = C + D if both B have &written tag and is written (has metadata), the written content is transferred to C if C has &written tag (it mayHaveMetadata), otherwise the game tries D.
 
+
 A + B = 0 + D tapout transition if A has +tapoutTrigger tag
+
 
 A + B = C + D if C is a floor, the floor is placed underneath B
